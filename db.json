@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": "1764087887118",
+      "username": "Chandana DD",
+      "passwordHash": "$2a$10$qoMAt/TepoEnGHu2pxHBtuS4udYwUXs7Kyt9eOdVTAE19.RYwne9K"
+    },
+    {
+      "id": "1764088538644",
+      "username": "Chandana",
+      "passwordHash": "$2a$10$ZStkeoShpznt0Nj6r2dsp.aHUEoOFEcRbJTjo4XKDbAPJnaOCOR5K"
+    },
+    {
+      "id": "1786462908410",
+      "username": "madhu",
+      "passwordHash": "$2a$10$t34/ujC..w4LjsWOC36syOWcOKga1EGCMZMUKlY.ZMEKA8NOXgzpS"
+    }
+  ],
+  "moods": [
+    {
+      "id": "1764087909990",
+      "userId": "1764087887118",
+      "username": "Chandana DD",
+      "text": "happy",
+      "score": 3,
+      "mood": "very positive",
+      "wpm": 4,
+      "bp": {
+        "systolic": 70,
+        "diastolic": 60,
+        "status": "low"
+      },
+      "sleepHours": 8,
+      "sleepStatus": "adequate",
+      "createdAt": "2025-11-25T16:25:09.990Z"
+    },
+    {
+      "id": "1764088649245",
+      "userId": "1764088538644",
+      "username": "Chandana",
+      "text": "happy",
+      "score": 3,
+      "mood": "very positive",
+      "wpm": 1,
+      "bp": {
+        "systolic": 120,
+        "diastolic": 80,
+        "status": "hypertension stage 1"
+      },
+      "sleepHours": 8,
+      "sleepStatus": "adequate",
+      "createdAt": "2025-11-25T16:37:29.245Z"
+    },
+    {
+      "id": "1786462929826",
+      "userId": "1786462908410",
+      "username": "madhu",
+      "text": "i want to die",
+      "score": -2,
+      "mood": "negative",
+      "wpm": 13,
+      "bp": {
+        "systolic": 160,
+        "diastolic": 120,
+        "status": "hypertension stage 2"
+      },
+      "sleepHours": 3,
+      "sleepStatus": "very short",
+      "createdAt": "2026-08-11T15:42:09.826Z"
+    }
+  ]
+}

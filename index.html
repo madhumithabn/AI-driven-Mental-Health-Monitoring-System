@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>AI Health Monitor - Demo</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI Health Monitor (Demo)</h1>
+
+    <div id="auth-area">
+      <div id="register-form" class="card hidden">
+        <h2>Sign up</h2>
+        <input id="reg-username" placeholder="Username" />
+        <input id="reg-password" placeholder="Password" type="password" />
+        <button id="btn-register">Register</button>
+        <p>Have an account? <a href="#" id="show-login">Sign in</a></p>
+        <div class="message" id="reg-msg"></div>
+      </div>
+
+      <div id="login-form" class="card">
+        <h2>Sign in</h2>
+        <input id="login-username" placeholder="Username" />
+        <input id="login-password" placeholder="Password" type="password" />
+        <button id="btn-login">Login</button>
+        <p>Need an account? <a href="#" id="show-register">Register</a></p>
+        <div class="message" id="login-msg"></div>
+      </div>
+    </div>
+
+    <div id="dashboard" class="card hidden">
+      <div class="row">
+        <div><strong id="welcome"></strong></div>
+        <div><button id="btn-logout">Logout</button></div>
+      </div>
+
+      <h3>How are you feeling right now?</h3>
+      <textarea id="mood-text" placeholder="Type your mood/thoughts here..."></textarea>
+
+      <div class="row small-inputs">
+        <div class="bp-group">
+          <label>BP (mmHg)</label>
+          <div class="bp-fields">
+            <input id="bp-sys" placeholder="Systolic (e.g., 120)" />
+            <input id="bp-dia" placeholder="Diastolic (e.g., 80)" />
+          </div>
+        </div>
+
+        <div class="sleep-group">
+          <label>Sleep (hours)</label>
+          <input id="sleep-hours" placeholder="e.g., 7.5" />
+        </div>
+      </div>
+
+      <div class="row">
+        <button id="btn-submit">Submit Mood</button>
+        <div id="wpm-display">WPM: --</div>
+      </div>
+
+      <div id="response" class="response hidden">
+        <h4>Analysis</h4>
+        <p><strong>Mood:</strong> <span id="res-mood"></span></p>
+        <p><strong>Score:</strong> <span id="res-score"></span></p>
+        <p><strong>Typing Speed (WPM):</strong> <span id="res-wpm"></span></p>
+        <p><strong>Blood Pressure:</strong> <span id="res-bp"></span></p>
+        <p><strong>BP Interpretation:</strong> <span id="res-bp-status"></span></p>
+        <p><strong>Sleep (hours):</strong> <span id="res-sleep"></span></p>
+        <p><strong>Sleep Interpretation:</strong> <span id="res-sleep-status"></span></p>
+        <p><strong>Tips:</strong> <span id="res-tips"></span></p>
+        <p><strong>Support:</strong> <span id="res-support"></span></p>
+      </div>
+
+      <h4>Your recent entries</h4>
+      <ul id="history"></ul>
+    </div>
+
+    <div id="loading" class="hidden">Loading...</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
